@@ -1,0 +1,1 @@
+function generarRobo(){const d=prompt('Detalle del robo/hurto:')||'';copiarTexto(`*ROBO / HURTO*\nHora: ${obtenerHoraActual()}\nDetalle: ${d}`);}
