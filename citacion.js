@@ -1,0 +1,1 @@
+function generarCitacion(){const m=prompt('Motivo citación:')||'';copiarTexto(`*CITACIÓN*\nHora: ${obtenerHoraActual()}\nMotivo: ${m}`);}
