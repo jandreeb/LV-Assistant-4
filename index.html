@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LV Assistant 4.0</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>🚔 LV Assistant 4.0</h1>
+  <p>Centro de Operaciones - Lo Valledor</p>
+</header>
+
+<main class="container">
+
+<section class="card">
+<h2>Turno</h2>
+<p id="turnoHoy">Cargando...</p>
+</section>
+
+<section class="card">
+<h2>Usuario</h2>
+<p id="nombreUsuario"></p>
+<p id="indicativoUsuario"></p>
+<p id="patioUsuario"></p>
+</section>
+
+<section class="grid">
+<button id="btnAmbulante">Ambulante</button>
+<button id="btnNotificacion">Notificación</button>
+<button id="btnCitacion">Citación</button>
+<button id="btnBloqueo">Bloqueo</button>
+<button id="btnHallazgo">Hallazgo</button>
+<button id="btnRobo">Robo / Hurto</button>
+</section>
+
+<section class="card">
+<h2>Historial</h2>
+<div id="historial">Sin registros.</div>
+</section>
+
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/turnos.js"></script>
+<script src="js/utilidades.js"></script>
+<script src="js/configuracion.js"></script>
+<script src="js/plantillas.js"></script>
+<script src="js/motor.js"></script>
+<script src="js/ambulante.js"></script>
+<script src="js/notificacion.js"></script>
+<script src="js/citacion.js"></script>
+<script src="js/bloqueo.js"></script>
+<script src="js/hallazgo.js"></script>
+<script src="js/robo.js"></script>
+
+</body>
+</html>
