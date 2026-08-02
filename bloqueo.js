@@ -1,0 +1,1 @@
+function generarBloqueo(){const p=prompt('Patente:')||'';copiarTexto(`*BLOQUEO*\nPatente: ${p}\nHora: ${obtenerHoraActual()}`);}
