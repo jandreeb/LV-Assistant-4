@@ -1,0 +1,1 @@
+function generarHallazgo(){const o=prompt('Objeto encontrado:')||'';copiarTexto(`*HALLAZGO*\nObjeto: ${o}\nHora: ${obtenerHoraActual()}`);}
